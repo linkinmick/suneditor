@@ -22,7 +22,6 @@ coverage/
 temp_coverage/
 
 #only release branch, npm
-dist/**
 
 # Playwright
 test-results/
